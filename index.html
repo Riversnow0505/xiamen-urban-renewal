@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>厦门城市更新作为不动产存量时代第二曲线——客观城市研究</title>
+<style>
+:root{
+  --deep-water:#245C82; --night-blue:#16395A; --wave-blue:#3499CC;
+  --jade-green:#2F8A63; --wood-tint:#E1F1E9; --moon-white:#C9D1D9;
+  --fire-coral:#E8764B; --fire-terra:#D46A3D; --cinnabar:#C0392B;
+  --page-bg:#F2F6F8; --card-bg:#FFFFFF; --card-alt:#F7F9FB;
+  --ink:#1C2530; --ink-soft:#44505E; --muted:#6A7682;
+  --border:#DAE3EA; --border-soft:#E7ECF0;
+  --hl-warm:#FF9A66; --story-strong:#C45A2B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--page-bg); color:var(--ink); line-height:1.85;
+  font-size:clamp(15px,1.6vw,17px);
+}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px 80px}
+a{color:var(--deep-water);text-decoration:none}
+a:hover{text-decoration:underline}
+.cite{font-size:.82em;color:var(--wave-blue);border-bottom:1px dotted var(--wave-blue);white-space:nowrap}
+.cite:hover{color:var(--deep-water)}
+
+.hero{
+  background:linear-gradient(160deg,var(--night-blue) 0%,var(--deep-water) 55%,var(--wave-blue) 130%);
+  color:#fff;padding:clamp(40px,7vw,72px) 0 54px;margin-bottom:30px;
+  border-bottom:4px solid var(--fire-coral);
+}
+.hero .wrap{padding-top:0;padding-bottom:0}
+.hero h1{font-size:clamp(24px,4.2vw,40px);font-weight:800;letter-spacing:.5px;line-height:1.3;color:#fff}
+.hero .meta{margin-top:18px;font-size:clamp(13px,1.5vw,15px);color:var(--moon-white);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.hero .meta b{color:var(--hl-warm);font-weight:700}
+.hero .tag{display:inline-block;background:rgba(232,118,75,.18);border:1px solid var(--fire-coral);color:#fff;padding:3px 12px;border-radius:999px;font-size:12.5px;margin-top:16px}
+.creator{margin-top:14px;font-size:13px;color:var(--moon-white)}
+.disclaimer{margin-top:10px;font-size:12.5px;color:#ffd9c9;background:rgba(192,57,43,.22);border-left:3px solid var(--cinnabar);padding:8px 14px;border-radius:0 8px 8px 0;display:inline-block}
+
+nav.toc{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--border);padding:10px 0;margin-bottom:26px}
+nav.toc .wrap{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding-top:0;padding-bottom:0}
+nav.toc a{font-size:13px;color:var(--ink-soft);background:var(--card-alt);border:1px solid var(--border-soft);padding:5px 12px;border-radius:999px;transition:.15s}
+nav.toc a:hover{background:var(--wood-tint);color:var(--deep-water);text-decoration:none;border-color:var(--jade-green)}
+nav.toc .ttl{font-weight:700;color:var(--night-blue);margin-right:6px;font-size:13px}
+
+section{margin-bottom:34px;scroll-margin-top:64px}
+h2.sec{font-size:clamp(20px,3vw,27px);color:var(--night-blue);font-weight:800;padding-left:14px;border-left:5px solid var(--fire-coral);margin-bottom:16px;line-height:1.35}
+h3.sub{font-size:clamp(16px,2.2vw,19px);color:var(--deep-water);font-weight:700;margin:22px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--border-soft)}
+p{margin:12px 0;color:var(--ink-soft)}
+strong{color:var(--ink)}
+.hl{color:var(--fire-coral);font-weight:800}
+.hl-jade{color:var(--jade-green);font-weight:800}
+.card{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin:16px 0;box-shadow:0 2px 10px rgba(22,57,90,.04)}
+.card-alt{background:var(--card-alt)}
+.lede{font-size:1.02em;color:var(--ink)}
+ul.dots{margin:10px 0 10px 4px;list-style:none}
+ul.dots li{position:relative;padding:6px 0 6px 22px;color:var(--ink-soft)}
+ul.dots li:before{content:"";position:absolute;left:4px;top:14px;width:8px;height:8px;border-radius:50%;background:var(--wave-blue)}
+ul.dots li b{color:var(--ink)}
+
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13.5px;background:var(--card-bg);border-radius:10px;overflow:hidden;box-shadow:0 2px 10px rgba(22,57,90,.04)}
+th,td{border:1px solid var(--border-soft);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--deep-water);color:#fff;font-weight:700}
+tbody tr:nth-child(even){background:var(--card-alt)}
+td b{color:var(--fire-terra)}
+
+.note{background:#fdf3ec;border-left:4px solid var(--fire-terra);padding:14px 18px;border-radius:0 10px 10px 0;margin:16px 0;font-size:14px;color:var(--story-strong)}
+.note b{color:var(--cinnabar)}
+.note ul.dots li{color:var(--story-strong)}
+
+.refs{columns:2;column-gap:30px;font-size:12.5px;color:var(--ink-soft)}
+.refs li{break-inside:avoid;margin-bottom:8px;list-style:none;padding-left:16px;text-indent:-16px}
+.refs .cat{column-span:all;font-weight:800;color:var(--night-blue);margin:14px 0 6px;font-size:13.5px;border-bottom:2px solid var(--border-soft);padding-bottom:4px}
+@media(max-width:640px){.refs{columns:1}}
+
+footer{margin-top:40px;padding:24px 0;border-top:2px solid var(--border);font-size:12.5px;color:var(--muted);text-align:center}
+footer .cr{color:var(--night-blue);font-weight:700}
+
+@media(max-width:640px){
+  nav.toc a{padding:4px 9px;font-size:12px}
+}
+@media(hover:none){
+  a:hover{text-decoration:none}
+  nav.toc a:hover{background:var(--card-alt)}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>厦门城市更新作为不动产存量时代第二曲线——客观城市研究</h1>
+    <div class="meta">
+      <span>📅 日期：<b>2026-07-18</b></span>
+      <span>🏙 研究范围：厦门市城市更新（政策·资金·算账·玩家·风险·标杆）</span>
+    </div>
+    <div class="creator">创作者：River</div>
+    <div class="disclaimer">⚠️ 本报告含城市更新财务分析，仅供参考，<strong>不作为任何投资建议</strong>。重要决策请经专业人员核验，引用来源请二次核验时效性与真实性。</div>
+  </div>
+</header>
+<nav class="toc"><div class="wrap"><span class="ttl">目录</span><a href="#intro">引言</a><a href="#c1">1·政策升格与历史基底</a><a href="#c2">2·资金供给与可用性</a><a href="#c3">3·算账逻辑与复合收益</a><a href="#c4">4·玩家格局与分层空间</a><a href="#c5">5·社会协同与技术风险</a><a href="#c6">6·标杆路径的可迁移性</a><a href="#conc">结论</a><a href="#refs">参考文献</a></div></nav>
+<div class="wrap">
+<section id="intro"><h2 class="sec">引言</h2><div class="card section-lede"><p>在中国城镇化率已突破 67%、城市从“增量扩张”全面转入“存量提质”的宏观背景下，城市更新不再仅是空间修补手段，而被寄望为地方政府与不动产市场的“第二曲线”——但需要明确：这是一种结论后的反思层，而非本研究的出发点。本报告以厦门为样本，客观研判：在不动产存量时代，以制度驱动的存量更新能否成为城市可持续增长的新动能？这一问法须拆解为一条“决策逻辑 spine”：需求是否真实（政策与历史基底）、资金能否持续、账能否算平、新主体有无空间、过程是否安全（社会协同与技术风险）、标杆经验是否学得来。</p>
+<p>截至 2026 年，国家层面已出台首部国家级城市更新专项规划，以 10 项指标、23 项任务将更新量化为带考核的硬任务（<a class="cite" href="https://www.gov.cn/zhengce/202605/content_7069180.htm" target="_blank" rel="noopener">国新办吹风会</a>）；厦门亦以《经济特区城市更新条例》将收益平衡机制法定化（<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202412/t20241219_288346.htm" target="_blank" rel="noopener">厦门人大</a>），全省“十五五”城市更新规划更将“闽台城建城创”写入目标（<a class="cite" href="https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202607/t20260714_7177697.htm" target="_blank" rel="noopener">福建省政府</a>）。基于上述框架，本报告提前预告三项贯穿性发现：其一，政策与资金将更新需求“锁定”为真实任务，但社会资本尚未规模化滚动；其二，单一运营账普遍算不平，须靠“空间+资产+资本”复合收益与制度红利组合包才能平衡；其三，新主体存在“分层配套补位”而非“重资产主角”的定位空间。后文六章将逐一验证。</p></div></section>
+<section id="c1"><h2 class="sec">1. 政策升格与历史基底：需求是否真实</h2><div class="card section-lede"><p class="lede"><strong>核心判断</strong>　需求"真实"——从政策倡导到量化考核硬任务</p></div>
+<p>本章核心命题：厦门城市更新的需求信号是"真实"的。判断依据不在主观愿景，而在政策层的制度锁定——国家与省级专项规划已将更新量化为带考核的任务书，厦门特区条例则给出法定边界与算账口子。三者叠加，使更新从"政策倡导"升级为"量化考核硬任务"，为后文"钱、账、人"三问提供确定前提。</p>
+<h3 class="sub">论据</h3>
+<h3 class="sub">一、三级专项规划：国家与省级已落地量化"任务书"</h3>
+<p>国家层面，《城市更新"十五五"规划》2026年5月经国务院常务会议审议、由国务院印发，系我国首部国家级城市更新专项规划 (<a class="cite" href="https://www.gov.cn/zhengce/202605/content_7069180.htm" target="_blank" rel="noopener">国新办吹风会</a>)。规划设10项主要指标、23项重点任务，并给出可量化"验收表"：十五五新开工改造城镇老旧小区11.5万个、更新改造约1500个老旧街区厂区 (<a class="cite" href="https://news.gmw.cn/2026-06/09/content_38818085.htm" target="_blank" rel="noopener">光明日报</a>)；同期改造城镇危旧房约50万套（间）（<a class="cite" href="https://www.gov.cn/zhengce/202605/content_7069180.htm" target="_blank" rel="noopener">中国政府网</a>)；改造提升城中村约4000个 (<a class="cite" href="https://www.gov.cn/zhengce/202605/content_7070588.htm" target="_blank" rel="noopener">中国政府网</a>)。资金侧形成硬约束——2026年中央预算内投资城市更新专项970亿元、超长期特别国债支持地下管网改造1600亿元 (<a class="cite" href="https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/202606/content_7071519.htm" target="_blank" rel="noopener">中国政府网</a>)。</p>
+<p>省级层面，《福建省"十五五"城市更新规划》（闽政〔2026〕9号）2026年7月7日由省政府印发，规划期2026—2030年，设10项指标，以"六个城市"框架明确21项重点任务、14项重大行动，并首次将"闽台合作'城建城创'品牌进一步打响"写入2030年目标 (<a class="cite" href="https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202607/t20260714_7177697.htm" target="_blank" rel="noopener">福建省政府</a>)。</p>
+<p>市级层面，厦门已施行《厦门经济特区城市更新条例》（2024年12月通过、2025年3月1日施行） (<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202412/t20241219_288346.htm" target="_blank" rel="noopener">厦门人大</a>)；全市《城市更新专项规划（2025—2035年）》尚在编制 (<a class="cite" href="https://zygh.xm.gov.cn/zfxxgk/zfxxgkml/zhxx/tajy/202604/t20260409_2990084.htm" target="_blank" rel="noopener">厦门资源规划局</a>)，而城市更新已作为重大工程纳入《厦门市十五五规划纲要》（2026年4月发布），如同文顶、东渡片区更新 (<a class="cite" href="https://fgw.fujian.gov.cn/zwgk/xwdt/sxdt/202604/t20260422_7130053.htm" target="_blank" rel="noopener">福建省发改委</a>)。</p>
+<h3 class="sub">二、特区条例：算账口子与政策红线</h3>
+<p>《条例》提供清晰收益平衡机制：老城区改造、历史文化保护等情形可异地组合供应土地、统筹成本收益（第二十八条）；探索综合评价出让、带设计方案出让、混合产业用地出让（第二十六条）；工业用地合规提高容积率不再增缴价款（第二十九条）——此即"肥瘦搭配""容积率奖励"的法定依据 (<a class="cite" href="https://cloud.xm.gov.cn/165/service/2919283.xhtml" target="_blank" rel="noopener">市资源规划局解读</a>)。</p>
+<p>同时划定红线：特定区域（本岛老城）遵循减量原则、严格控制新增住宅建设（第十四条）；坚持量力而行，防止反复施工、大拆大建（第四条），与中央"老城不能再拆"要求一脉相承 (<a class="cite" href="https://www.gov.cn/zhengce/202605/content_7069180.htm" target="_blank" rel="noopener">中国政府网（国新办吹风会）</a>)。</p>
+<h3 class="sub">三、闽台"城建城创"：合作机制已具雏形</h3>
+<p>福建省住建厅披露，2025年已在15个省级财政支持的城市更新、完整社区项目中引入台湾团队，借鉴社区营造经验转化为落地项目 (<a class="cite" href="https://zjt.fujian.gov.cn//xxgk/rdjyhzxtabl/rdjyblqk/202605/t20260528_7153426.htm" target="_blank" rel="noopener">福建省住建厅</a>)。海沧区以"规划—建设—运营"一体化机制完成12个乡村（社区）改造，累计吸引60余个台湾团队、200余名台青 (<a class="cite" href="https://www.haicang.gov.cn/xx/zdxxgk/zdxxgk/rdzx/zxgz/202604/t20260423_1145754.htm" target="_blank" rel="noopener">海沧区政府</a>)；翔安东园社区作为2025年闽台乡建乡创省级样板，引入台湾团队"陪护式服务" (<a class="cite" href="https://big5.china.com.cn/gate/big5/zw.china.com.cn/2025-06/24/content_117945314.shtml" target="_blank" rel="noopener">中国网</a>)。城建城创正从乡村社区营造起步，上升为制度化合作品牌。</p>
+<h3 class="sub">四、历史基底：正反案例的经验坐标</h3>
+<p>鼓浪屿是"保护—商业化"张力样本。2017年"鼓浪屿：历史国际社区"列入世界遗产，但旅游繁荣挤压民生业态、社区人口萎缩、管理机构条块分割，遗产本体受商业冲动蚕食 (<a class="cite" href="https://qnzs.youth.cn/jsxw/201709/t20170914_10715503.htm" target="_blank" rel="noopener">人民网</a>)。厦门以《鼓浪屿世界文化遗产保护条例》+业态控制导则+日承载量5万人次管控应对 (<a class="cite" href="http://paper.ce.cn/jjrb/page/1/2020-12/20/09/2020122009_pdf.pdf" target="_blank" rel="noopener">经济日报</a>)。其教训：遗产地"社区+景区"双重定位若无容量与业态管控，更新易滑向过度商业化。</p>
+<p>旧厂房转型则提供正面范式。湖里老工业区留存约120万平方米厂房 (<a class="cite" href="https://finance.people.com.cn/n1/2017/0419/c1004-29222420.html" target="_blank" rel="noopener">人民网</a>)，经"优二进三、腾笼换凤"，华美卷烟厂旧厂区改造为华美空间文创园（5.5万平方米）（<a class="cite" href="https://finance.people.com.cn/n1/2017/0419/c1004-29222420.html" target="_blank" rel="noopener">人民网</a>)，拓展为1.35平方公里"特区·1980"创意产业园 (<a class="cite" href="https://www.huli.gov.cn/zwgk/hlyw/202504/t20250427_1097957.htm" target="_blank" rel="noopener">湖里区政府</a>)，累计改造老厂房约20万平方米、投资近7亿元 (<a class="cite" href="https://www.huli.gov.cn/zwgk/bmdt/202409/t20240906_1067725.htm" target="_blank" rel="noopener">湖里区政府</a>)。思明老城方面，全市最大旧城湖滨一至四里改造完成返迁，2000年前建成的1124个老旧小区全部完成改造 (<a class="cite" href="https://xm.gov.cn/jdhy/xwfbh/xmzwndbc/" target="_blank" rel="noopener">厦门市政府</a>)；108个城中村现代化治理累计投入62.7亿元、腾出182万平方米空间 (<a class="cite" href="https://cloud.xm.gov.cn/165/service/2962254.xhtml" target="_blank" rel="noopener">厦门市政府</a>)。</p>
+<h3 class="sub">分析</h3>
+<p>纵向看，厦门更新经历"实践探索—立法保障—规划量化"的递进。国家规划以真金白银锁定投入，省级规划以指标分解任务，特区条例以法定边界界定可行空间——三层叠加使需求成为带考核、带资金、带约束的硬任务。横向看，鼓浪屿的过度商业化教训与旧厂房成功转型共同构成经验坐标：更新须以容量管控与业态引导为前提，方能避免"重开发、轻运营"。</p>
+<div class="note"><b>小结</b>　本章论证：厦门城市更新需求"真实"。政策层已用"国家专项规划+省级专项规划+特区条例"把需求量化锁定，并辅以中央财政硬投入与闽台城建城创机制。这为后文Q1钱、Q2账、Q3人三问提供确定政策前提。</div>
+<div class="note"><b>📌 数据口径说明</b>
+<ul class="dots">
+<li>"十五五期间城市更新市场总容量预计15万亿至20万亿元"为中信建投、银河证券等机构测算（经济参考报、央视网报道），属行业机构估算、非政府统计，本章未将其作为确定事实陈述，仅作背景参考。</li>
+</ul>
+</div></section>
+<section id="c2"><h2 class="sec">2. 资金供给与可用性：钱能否持续</h2><div class="card section-lede"><p class="lede"><strong>核心判断</strong>　城市更新进入"十五五"国家级战略周期后，资金需求被量化锁定、规模空前。本章的核心判断是：资金"能不能持续"并非非黑即白——当前财政与政策性金融的"托底盘子"在快速扩大，厦门已落地一批真实资金，但供给高度依赖公共部门，社会资本尚未形成规模化滚动；能否持续，取决于能否把财政端的"启动杠杆"转化为金融与社会资本的"长效循环"。</p></div>
+<h3 class="sub">论据</h3>
+<h3 class="sub">一、融资工具图谱：从单一财政到多元组合</h3>
+<p>国家层面已搭建起多层级的资金图谱。财政端，中央预算内投资已于2025年设立"城市更新专项"，2026年安排规模970亿元，重点支持城镇老旧小区、城市危旧房改造；同年超长期特别国债安排1600亿元支持城市地下管网改造，较上年增加250亿元 (<a class="cite" href="https://finance.people.com.cn/BIG5/n1/2026/0608/c1004-40736222.html" target="_blank" rel="noopener">多部门：三方面抓手推动城市更新提质增效</a>)。"十四五"以来，中央预算内投资累计安排已超4700亿元支持地下管网与老旧小区改造 (<a class="cite" href="https://m.thepaper.cn/newsDetail_forward_30921784" target="_blank" rel="noopener">多部门联动破解城市更新资金难题</a>)。</p>
+<p>债务与金融端，国办发〔2024〕52号文扩大了专项债投向领域与用作项目资本金比例（由25%提高至30%），并试点"自审自发" (<a class="cite" href="https://zwfw.gansu.gov.cn/gannan/tsfw/qyrzyqzq/zczx/zc/art/2025/art_704ff4e859f9441486ca900e0420c8c8.html" target="_blank" rel="noopener">地方政府专项债券新机制解读</a>)；2026年8000亿元新型政策性金融工具将城市更新列为重点支持领域之一 (<a class="cite" href="https://www.21jingji.com/article/20260528/herald/dcf651b45b1f30a98a6befbda442006a.html" target="_blank" rel="noopener">城市更新"十五五"规划：支持专项债用作资本金</a>)。顶层还明确"规范实施政府和社会资本合作新机制"，并支持设立城市更新基金——截至2024年底，全国已有28个城市设立城市更新基金，总规模约4550亿元 (<a class="cite" href="https://m.thepaper.cn/newsDetail_forward_30921784" target="_blank" rel="noopener">多部门联动破解城市更新资金难题</a>)。在退出闭环上，基础设施REITs成为关键工具：华夏金隅智造工场REIT作为首单城市更新产业园REIT于2025年1月发售，首募规模11.36亿元，2026年一季度末出租率达91.72% (<a class="cite" href="http://dz.jjckb.cn/www/pages/webpage2009/html/2025-02/26/content_104921.htm" target="_blank" rel="noopener">华夏金隅智造工场REIT详情</a>)。</p>
+<h3 class="sub">二、厦门已落地的真实金额</h3>
+<p>厦门的资金到账呈现"政策性金融挑大梁"的特征。据市资源规划局答复，2025年厦门获中央预算内投资3303万元、政策性金融8490万元；2026年申报53个城市更新项目，资金需求5.9亿元 (<a class="cite" href="https://zygh.xm.gov.cn/zfxxgk/zfxxgkml/zhxx/tajy/202605/t20260513_2995890.htm" target="_blank" rel="noopener">厦门市资源规划局答复函</a>)。体量更大的来自城中村专项借款：农发行厦门分行提供城中村专项借款273.7亿元，覆盖五通、前埔等8个项目；其中五通社区作为唯一市级城中村专项借款项目，获80.83亿元政策支持，国开行、农发行授信40亿元 (<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">厦门市住建局提案答复（融资与民企参与）</a>；<a class="cite" href="https://www.xmtv.cn/xmtv/2026-02-02/9742dcdc55c2ca1f.html" target="_blank" rel="noopener">五通社区城中村改造</a>)。此外，市政停车REITs试点正在推进，安居控股、国贸组成的沙坡尾联合体参与片区更新 (<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">厦门市住建局提案答复（融资与民企参与）</a>)。厦门还于2025年入选中央财政支持实施城市更新行动20城之一，按东部地区标准可获不超过8亿元定额补助 (<a class="cite" href="https://cpc.people.com.cn/n1/2025/0605/c64387-40494311.html" target="_blank" rel="noopener">2025年度中央财政支持实施城市更新行动评选结果公示</a>)。</p>
+<h3 class="sub">三、需求侧量级与供给张力</h3>
+<p>需求侧量级被清晰量化：据多家机构测算，"十五五"期间全国城市更新市场总容量预计达15万亿—20万亿元，其中仅地下管网一项约5万亿元 (<a class="cite" href="https://finance.cctv.com/2026/05/29/ARTI1cAHuebbYX38Lna97haL260529.shtml" target="_blank" rel="noopener">城市更新"十五五"规划出炉 将带动十万亿元级投资</a>；<a class="cite" href="https://lw.xinhuanet.com/20260610/0eca8d8a6e3649ca8bd2e4e21f767938/c.html" target="_blank" rel="noopener">城市更新范式变革</a>)。厦门层面，2026年正实施约500个项目、总投资超1800亿元 (<a class="cite" href="https://paper.people.com.cn/zgcsb/pc/attachement/202603/23/d35337a1-6fc1-41c5-83f5-ee45cc740368.pdf" target="_blank" rel="noopener">中国城市报：厦门2026约500项目/1800亿</a>)。将厦门1800亿置于国家15万亿—20万亿的"天花板"之下，"需求大、供给需滚动"的张力十分明显：单靠已落地的数百亿级财政资金，远不足以覆盖滚动投资。</p>
+<h3 class="sub">四、社会资本为何观望</h3>
+<p><strong>数据显示</strong>，财政仍占城市更新投入的60%—70%，比例偏高 (<a class="cite" href="https://www.stcn.com/article/detail/2838016.html" target="_blank" rel="noopener">城市更新标杆：金隅智造工场REIT等</a>)。国家发改委高国力<strong>指出</strong>，当前社会资本参与程度不足，"仅靠政府投资远远满足不了城市更新面临的巨额资金需求" (<a class="cite" href="https://www.ndrc.gov.cn/wsdwhfz/202508/t20250818_1399868.html" target="_blank" rel="noopener">高国力：进一步发挥城市更新的拉动效应</a>)。北京市规划领域专家石晓冬亦<strong>坦言</strong>，更新项目回报周期长、难以快速盈利，导致"政府热、社会冷"的格局尚未根本扭转 (<a class="cite" href="https://www.toutiao.com/article/7659389520403644962/" target="_blank" rel="noopener">城市更新如何"长红"？石晓冬详解四大挑战</a>)。地方实践印证了这一判断：济南城市更新中，因盈利前景不明朗、退出机制不清晰，社会资本与长期战略投资者普遍持观望态度。综合来看，回报周期长、算不平账、依赖财政不可持续，是社会资本入场的三重顾虑；而金融资本"短周期、高回报"的偏好，与更新项目"长周期、低回报、高风险"存在天然错配 (<a class="cite" href="https://m.thepaper.cn/newsDetail_forward_30921784" target="_blank" rel="noopener">多部门联动破解城市更新资金难题</a>)。</p>
+<h3 class="sub">分析</h3>
+<p>将上述信息按"可得性"分层，可区分三类状态：</p>
+<ul class="dots">
+<li><strong>已落地</strong>：中央预算内3303万、政策性金融8490万、农发行专项借款273.7亿（8项目）、国开行五通授信40亿、安居控股/国贸沙坡尾联合体。</li>
+<li><strong>在推/申报中</strong>：市政停车REITs试点、2026年53个项目5.9亿申报、中央财政定额补助（厦门已入选、待分年拨付）、专项债与超长期国债的项目储备。</li>
+<li><strong>仅政策/尚待破局</strong>：依托城市建设基金设立的城市更新子基金（《厦门"十五五"金融促民间投资》厦府办规〔2026〕4号已明确鼓励民间资本参与资产盘活与REITs发行，但尚未见规模化落地案例）(<a class="cite" href="https://www.xm.gov.cn/zfgb/99833996" target="_blank" rel="noopener">厦府办规〔2026〕4号</a>)、PPP新机制的社会资本实质性进入、以及REITs从个案（金隅）向厦门本地资产复制。</li>
+</ul>
+<p>关键分析在于：厦门的"已落地"资金几乎全部来自财政与政策性金融，这与全国"财政占60%—70%"的结构高度一致。中央财政定额补助（≤8亿）、中央预算内投资、专项债、新型政策性金融共同构成了"托底盘子"，短期内足以支撑项目启动与滚动；但要把1800亿总投资持续滚动下去，必须让社会资本从"观望"转为"入场"，把财政占比降下来。金隅智造工场REIT的意义正在于提供了"旧厂改造—证券化回笼—新增更新"的闭环样本，但厦门本地尚未跑通同类路径。</p>
+<div class="note"><b>小结</b>　<strong>回应 Q1（钱能否持续进来？）</strong>：结论是"短期可持续、长期看闭环"。就可得性与持续性而言，财政与政策性金融的供给盘子正在系统性扩大（中央预算内专项970亿、超长期国债1600亿、专项债可作资本金、新型政策性金融8000亿、中央财政定额补助），厦门已有真实资金入账，钱"能进来"且有政策保障。但"能否持续滚动"的天花板，取决于财政杠杆能否撬动社会资本形成"投资—运营—变现"的长效循环。在财政占比仍达60%—70%、社会资本普遍观望的当下，厦门距离"自我造血、持续滚动"尚有结构性距离；能否把政策工具图谱转化为可复制的复合收益模型，将是第3章（算账逻辑与复合收益）需要回答的问题。</div>
+<h3 class="sub">关键发现</h3>
+<ul class="dots">
+<li>发现1：全国"十五五"城市更新市场总容量预计15万亿—20万亿元，地下管网单项约5万亿，构成需求天花板 (<a class="cite" href="https://finance.cctv.com/2026/05/29/ARTI1cAHuebbYX38Lna97haL260529.shtml" target="_blank" rel="noopener">CCTV</a>)。</li>
+<li>发现2：厦门已落地真实资金以政策性金融为主——农发行专项借款273.7亿（8项目）、国开行五通授信40亿、中央预算内3303万、政策性金融8490万 (<a class="cite" href="https://zygh.xm.gov.cn/zfxxgk/zfxxgkml/zhxx/tajy/202605/t20260513_2995890.htm" target="_blank" rel="noopener">资源规划局</a>；<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">住建局</a>)。</li>
+<li>发现3：财政仍占城市更新投入60%—70%，社会资本因回报周期长、算不平账而普遍观望 (<a class="cite" href="https://www.stcn.com/article/detail/2838016.html" target="_blank" rel="noopener">证券时報</a>；<a class="cite" href="https://www.ndrc.gov.cn/wsdwhfz/202508/t20250818_1399868.html" target="_blank" rel="noopener">发改委高国力</a>)。</li>
+<li>发现4：REITs是打通"投融管退"闭环的关键，金隅首单已验证可行性（2026Q1出租率91.72%），但厦门本地仅市政停车REITs在试点 (<a class="cite" href="http://dz.jjckb.cn/www/pages/webpage2009/html/2025-02/26/content_104921.htm" target="_blank" rel="noopener">华夏金隅REIT</a>；<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">住建局</a>)。</li>
+</ul>
+<h3 class="sub">数据摘要</h3>
+<table>
+<thead><tr>
+<th>指标</th>
+<th>数据</th>
+<th>来源</th>
+</tr></thead><tbody>
+<tr>
+<td>全国十五五市场总容量</td>
+<td>15万亿—20万亿元</td>
+<td><a class="cite" href="https://finance.cctv.com/2026/05/29/ARTI1cAHuebbYX38Lna97haL260529.shtml" target="_blank" rel="noopener">CCTV</a></td>
+</tr>
+<tr>
+<td>中央预算内投资城市更新专项（2026）</td>
+<td>970亿元</td>
+<td><a class="cite" href="https://finance.people.com.cn/BIG5/n1/2026/0608/c1004-40736222.html" target="_blank" rel="noopener">人民网</a></td>
+</tr>
+<tr>
+<td>超长期特别国债（地下管网，2026）</td>
+<td>1600亿元</td>
+<td><a class="cite" href="https://finance.people.com.cn/BIG5/n1/2026/0608/c1004-40736222.html" target="_blank" rel="noopener">人民网</a></td>
+</tr>
+<tr>
+<td>新型政策性金融工具（2026，含城市更新）</td>
+<td>8000亿元</td>
+<td><a class="cite" href="https://www.21jingji.com/article/20260528/herald/dcf651b45b1f30a98a6befbda442006a.html" target="_blank" rel="noopener">21世纪经济报道</a></td>
+</tr>
+<tr>
+<td>厦门农发行城中村专项借款</td>
+<td>273.7亿元（8项目）</td>
+<td><a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">住建局答复</a></td>
+</tr>
+<tr>
+<td>国开行五通社区授信</td>
+<td>40亿元</td>
+<td><a class="cite" href="https://www.xmtv.cn/xmtv/2026-02-02/9742dcdc55c2ca1f.html" target="_blank" rel="noopener">厦门广电</a></td>
+</tr>
+<tr>
+<td>厦门中央预算内/政策性金融（2025）</td>
+<td>3303万/8490万</td>
+<td><a class="cite" href="https://zygh.xm.gov.cn/zfxxgk/zfxxgkml/zhxx/tajy/202605/t20260513_2995890.htm" target="_blank" rel="noopener">资源规划局答复</a></td>
+</tr>
+<tr>
+<td>厦门2026项目/总投资</td>
+<td>约500个/超1800亿</td>
+<td><a class="cite" href="https://paper.people.com.cn/zgcsb/pc/attachement/202603/23/d35337a1-6fc1-41c5-83f5-ee45cc740368.pdf" target="_blank" rel="noopener">中国城市报</a></td>
+</tr>
+<tr>
+<td>财政占城市更新投入</td>
+<td>60%—70%</td>
+<td><a class="cite" href="https://www.stcn.com/article/detail/2838016.html" target="_blank" rel="noopener">证券时報</a></td>
+</tr>
+</tbody></table></section>
+<section id="c3"><h2 class="sec">3. 算账逻辑与复合收益：账能否算平</h2><div class="card section-lede"><p class="lede"><strong>核心判断</strong>　城市更新"算平账"的关键，不在于运营收益率是否漂亮，而在于能否把运营账纳入"空间+资产+资本"的复合收益框架，并借助制度工具把高收益地块与低收益地块打包平衡。数据显示，单看运营账，大部分项目活不下去；但纳入复合收益与制度红利后，组合包层面可以算平。</p></div>
+<h3 class="sub">论据</h3>
+<p><em>一、行业收益率困局：运营账普遍算不平。</em> 博为国际调研指出，老旧厂区、历史街区等运营型项目培育周期长、回收难，某厂房改造的艺术园区运营收益率仅 1.5%，低于管理与财务成本，某工厂改文化街区运营 5 年持续亏损、靠补贴维持；其判断"如果只看运营本身的账，大部分项目都活不下去"（<a class="cite" href="https://bovor-plan.net/Article/detail/id/1098.html" target="_blank" rel="noopener">城市更新算不过账，学麦当劳和万豪建复合商业模式</a>）。行业层面，前瞻产业研究院总结城市更新面临市场、资金、政策、财务等七大风险，项目平均回收期达 8.5 年，深圳大量项目因商办超配致空置率突破 30%（<a class="cite" href="http://www.zgglzx.cn/article/678" target="_blank" rel="noopener">城市更新全流程实战指南</a>）。但长周期微利模式亦可成立：中建三局宜昌刘家大堰社区"投建运一体化"投入建设约 1620 万元、20 年运营投入预计 8837 万元、总收入预计 11419 万元，约第 11 年实现收支平衡、最终盈利 962 万元（<a class="cite" href="https://new.qq.com/rain/a/20260622A0A6LW00" target="_blank" rel="noopener">瞭望·投建运一体化算好长远账</a>）；洛阳龙兴社区 20 年运营期年净收益约 1800 万元、约 10 年收回成本（<a class="cite" href="https://news.lyd.com.cn/system/2023/08/03/032423110_02.shtml" target="_blank" rel="noopener">洛龙区探索老旧小区改造好路子</a>）。</p>
+<p><em>二、复合收益模型：麦当劳/万豪式"1 和 0"。</em> 麦当劳以汉堡薯条为流量入口（"1"），以地产租赁、品牌特许、供应链为利润核心（"0"），2024 年租金收入达 100.17 亿美元、占总收入 38.65%（<a class="cite" href="https://finance.ifeng.com/c/8lZNZNleRxz" target="_blank" rel="noopener">卖铺套现 30 亿却不离场？麦当劳其实是个地产大佬</a>）；万豪主要靠品牌输出与管理服务赚钱。城市更新可构建三重盈利：基础运营收入覆盖成本、品牌/IP 特许授权、资产增值与金融收益（REITs/基金）（<a class="cite" href="https://bovor-plan.net/Article/detail/id/1098.html" target="_blank" rel="noopener">博为国际</a>）。落地案例上，中海大吉巷"地上守形制、地下挖价值"，成为北京中轴线申遗标志性工程（<a class="cite" href="https://www.stcn.com/article/detail/2838016.html" target="_blank" rel="noopener">城市更新标杆：金隅智造工场 REIT/中海大吉巷</a>）；华夏金隅智造工场 REIT 保留约 85% 工业空间基因，通过公募 REITs 证券化回笼（募资约 11.356 亿元、出租率 91.72%），形成"改造—运营—退出—再投资"闭环（<a class="cite" href="http://www.xinhuanet.com/finance/20250312/102cf50ca7fe46baa627b550324346dc/c.html" target="_blank" rel="noopener">华夏金隅智造工场 REIT</a>, <a class="cite" href="https://www.cnstock.com/commonDetail/366479" target="_blank" rel="noopener">金隅智造工场 REIT</a>）。</p>
+<p><em>三、厦门《条例》算账口子如何落地——区别于纯运营账的制度红利。</em> 《厦门经济特区城市更新条例》提供四组工具：其一，异地组合供地（第二十八条），老城区改造、历史文化保护项目可异地组合供应土地以统筹成本收益（<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202412/t20241219_288346.htm" target="_blank" rel="noopener">条例全文</a>, <a class="cite" href="https://cloud.xm.gov.cn/165/service/2919283.xhtml" target="_blank" rel="noopener">资源规划局解读</a>）；其二，附条件出让（第二十七条），将历史文化保护、环境整治要求纳入出让条件吸引社会资本（<a class="cite" href="https://xm.gov.cn/ftzb/szgjjdxmjjtqcsgxtl/wzsl/index_11972.htm" target="_blank" rel="noopener">市政府文字实录</a>）；其三，容积率奖励与地价优惠（第二十九条），工业用地提高容积率不增缴价款、多地块联动成本计入地价；其四，肥瘦搭配（第十三条规划指标全市统筹平衡、第二十四条土地整合置换），将盈利项目与公益项目打包、以商业利润反哺文保与老旧小区成本。其本质是拿"肥"项目收益补"瘦"项目缺口，使组合包而非单点项目算平。厦门本地已现雏形：屿见闽南·时光幻境盘活东渡客运码头存量资产、经土地用途与功能变更实现国有资产效益最大化，2020 年以来全市再开发 245 宗、1070.32 公顷（<a class="cite" href="https://www.hubpd.com/detail/index.html?contentId=2305843009218139088" target="_blank" rel="noopener">厦门开展低效用地盘活利用攻坚</a>）；五缘湾湿地公园 TOD 以带城市设计图则供地、配套无偿移交方式创新供给（<a class="cite" href="https://www.toutiao.com/article/7373994467528999464" target="_blank" rel="noopener">五缘湾湿地公园 TOD 综合开发案例</a>）。跨地域亦印证：南京以"片区统筹+肥瘦搭配"破解单地块算账两极端（<a class="cite" href="https://www.toutiao.com/article/7651802695682785835" target="_blank" rel="noopener">江苏用"片区统筹"破解城市更新困局</a>）；武汉以容积率奖励（武自然资建发〔2025〕6 号）激励代建公共设施、入选全国优秀案例（<a class="cite" href="https://www.sohu.com/a/1024842756_121106908" target="_blank" rel="noopener">容积率怎么"搬家"</a>）；彭州龙兴寺片区政府投入 14.03 亿元、土地出让收益 13.56 亿元基本持平，企业投入 22.98 亿元、2025 年带动旅游消费超 11 亿元，实现从"政府输血"到"自我造血"（<a class="cite" href="https://sc.people.com.cn/n2/2026/0213/c345167-41502210.html" target="_blank" rel="noopener">守文脉焕新老城</a>）。</p>
+<h3 class="sub">分析</h3>
+<p>复合收益模型在逻辑上自洽，但落地依赖三前提：长周期低息资金（解决财务可持续）、运营前置与业态匹配（管控市场风险）、制度工具真正可执行（异地组合与肥瘦搭配跨区域落地而非停留在文本）。厦门的制度红利真实存在，但"口子"转化为现金流，仍取决于规划指标能否跨区统筹、附条件出让能否找到接盘社会资本、容积率奖励能否在更新单元内转移——目前是"可"，而非"已"。</p>
+<div class="note"><b>小结</b>　回应 Q2：账在<strong>组合包层面可以算平，在单点运营层面普遍算不平</strong>。厦门《条例》为组合包算平提供了真实制度工具，但财务平衡的实现需"低息长钱+运营能力+跨区统筹"三件套齐备。十五五窗口下，全国 15—20 万亿元、厦门约 1800 亿元的市场容量（<a class="cite" href="https://www.gov.cn/zhengce/202605/content_7070588.htm" target="_blank" rel="noopener">城市更新"十五五"规划 国发〔2026〕12 号</a>, <a class="cite" href="https://m.thepaper.cn/newsDetail_forward_32839623" target="_blank" rel="noopener">张志红专访</a>），为复合收益模型提供了规模天花板与试验场。</div>
+<h3 class="sub">可持续风险矩阵（四类）</h3>
+<table>
+<thead><tr>
+<th>风险类别</th>
+<th>典型表现</th>
+<th>触发后果</th>
+<th>缓释要点</th>
+</tr></thead><tbody>
+<tr>
+<td>政策风险</td>
+<td>规划调整、容积率奖励取消、文保红线收紧、产权确权困境</td>
+<td>盈利底线被击穿、可开发面积缩水</td>
+<td>弹性规划、尽职调查前置、监管协议约束</td>
+</tr>
+<tr>
+<td>市场风险</td>
+<td>招商不及预期、租金下行、商办空置率超 30%</td>
+<td>现金流回正延后、去化周期拉长</td>
+<td>运营前置、分期开发滚动投入</td>
+</tr>
+<tr>
+<td>运营风险</td>
+<td>管理/协调成本占改造总投高企、培育期长</td>
+<td>微利被成本吞噬</td>
+<td>引入专业运营、投建运一体化</td>
+</tr>
+<tr>
+<td>财务风险</td>
+<td>杠杆过高、短债长投、退出不畅、IRR 跌破 8% 警戒线</td>
+<td>资金链断裂</td>
+<td>匹配低息长期资金、以 REITs/基金退出</td>
+</tr>
+</tbody></table>
+<h3 class="sub">财务假设模板（框架，非实测）</h3>
+<ul class="dots">
+<li>收入端：基础运营收入、资产增值、金融收益、补贴与政策红利</li>
+<li>成本端：征拆/腾退、改造/建安、运营、财务成本</li>
+<li>平衡逻辑：组合包内部交叉补贴，更新单元/片区层面整体 NPV≥0</li>
+<li>标注：假设框架，非特定项目实测</li>
+</ul></section>
+<section id="c4"><h2 class="sec">4. 玩家格局与分层空间：新主体有无空间</h2><h3 class="sub">📌 论点</h3>
+<p>厦门城市更新的玩家结构已从"单一政府主导"演化为"央企/市级统筹层 + 市属国企实施层 + 民营与专业运营层 + 金融机构赋能层 + 集体经济组织参与层"的五层复合生态。对研究核心问题 Q3（新人/新主体有无空间）的回答是：<strong>有空间，但该空间是"分层配套型"而非"主角替代型"</strong>——重资产、强公益、长周期环节由国资兜底，轻资产、内容型、运营型环节向民营与专业机构敞开，集体经济组织则作为城中村改造的天然实施主体获得制度性席位。</p>
+<h3 class="sub">论据</h3>
+<h3 class="sub">1. 玩家地图（分层）</h3>
+<p>① 央企/市级统筹层：中建四局以社会资本方参与湖里围里社区，形成"中建四局51% + 湖里国投10% + 围里社区39%"三方合资联合体（<a class="cite" href="https://www.fujian.gov.cn/zwgk/ztzl/gjcjgxgg/xld/202503/t20250320_6785574.htm" target="_blank" rel="noopener">福建省政府</a>）；中铁二十二局三公司承接思明区老旧小区EPC改造梧村标段，10社区107小区20049户（<a class="cite" href="https://fjrb.fjdaily.com/pc/con/202606/11/content_541211.html" target="_blank" rel="noopener">福建日报</a>）。</p>
+<p>② 市属国企实施层：建发系（建发更新建设/联发/建发城服/建发合诚）全周期覆盖（<a class="cite" href="https://m.taihainet.com/news/xmnews/ldjj/2026-06-02/2860951.html" target="_blank" rel="noopener">海峡导报</a>）；国贸控股/国贸地产联合轨道拿下将军祠城芯地块；象屿依托供应链+城市开发；轨道集团专攻TOD；安居控股定位保障性与商品住房；特建投海湾中标同安西湖代建（<a class="cite" href="https://cloud.xm.gov.cn/165/service/2985206.xhtml" target="_blank" rel="noopener">厦门政府云</a>）；市政集团承担市政基建；城投2020年以来累计32个安商房项目超626万㎡（<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006493.htm" target="_blank" rel="noopener">厦门住建局</a>）。</p>
+<p>③ 民企与专业运营商层：退化公园/退化村屋顶微改造被招商蛇口引入海上世界（<a class="cite" href="https://thepaper.cn/newsDetail_forward_32940353" target="_blank" rel="noopener">澎湃</a>）；果壳街区、嘉禾良库、后江IN象、101聚厂、1905影视街区等老旧厂房改造主题街区（<a class="cite" href="https://share.fjdaily.com/displayTemplate/news/newsDetail/1157/2170622.html?isView=true" target="_blank" rel="noopener">福建日报</a>）；亚朵"见野"入驻沙坡尾58号星鲨旧厂房（<a class="cite" href="https://local.cctv.com/2025/03/18/ARTI61oAF3fvpQ6HaKqE7auH250318.shtml" target="_blank" rel="noopener">央视</a>）；联发物业、福信里物业承接城中村"大物业"（<a class="cite" href="https://www.fujian.gov.cn/zwgk/ztzl/gjcjgxgg/xld/202503/t20250320_6785574.htm" target="_blank" rel="noopener">福建省政府</a>）。</p>
+<p>④ 金融机构赋能层：农发行厦门分行8个城中村改造专项借款273.7亿元，国开行参与五通社区专项借款80.83亿元（<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">厦门住建局</a>；<a class="cite" href="https://www.xmtv.cn/xmtv/2026-02-07/e8e37c7cf04671d9.html" target="_blank" rel="noopener">厦门广电</a>）；市政停车REITs、金隅智造工场REIT推进。</p>
+<p>⑤ 集体经济组织参与层：围里社区占股39%；五通社区银霞生鲜市集统一回购委托专业公司（<a class="cite" href="https://www.fujian.gov.cn/zwgk/ztzl/gjcjgxgg/dt/202411/t20241128_6580502.htm" target="_blank" rel="noopener">福建日报/省政府</a>）；新垵村与建发合资建垵城服"国企+村集体"大物业（<a class="cite" href="https://zjt.fujian.gov.cn/hygl/csgl/202512/t20251216_7047008.htm" target="_blank" rel="noopener">福建省住建厅</a>）。</p>
+<h3 class="sub">2. 竞争与分层格局（量化）</h3>
+<p>中指研究院数据显示，2025年拿地金额TOP100房企中84家为央国企及地方国资、前十中8家为央国企；销售额TOP50房企中六成已规模化开展代建，其中央国企近四成（<a class="cite" href="https://finance.sina.com.cn/roll/2026-01-09/doc-inhftcfr0493639.shtml" target="_blank" rel="noopener">新浪财经引中指研究院</a>；<a class="cite" href="https://new.qq.com/rain/a/20260131A02IH900?refer=cp_1009" target="_blank" rel="noopener">央广网引中指研究院代建报告</a>）。至于更细的实施主体份额拆分（如"央国企45%–50%、地方平台35%–40%、民企不足10%、纯民企单一主体不足5%"），仅见于行业机构/自媒体估算，缺乏住建部或权威部委交叉印证，<strong>口径存疑，此处不作为确定事实引用</strong>。厦门与全国同构：重资产主角=国资，轻资产配套=民企。</p>
+<h3 class="sub">3. 厦门2026片区 pipeline</h3>
+<ul class="dots">
+<li>同文顶首开区：厦门首个"带现状建筑物和风貌保护要求出让"项目，首开区约1.87万㎡，申请5亿专项债、签约率93.3%，建发运营（<a class="cite" href="https://fj.people.com.cn/BIG5/n2/2026/0529/c181466-41595428.html" target="_blank" rel="noopener">人民网</a>；<a class="cite" href="https://zygh.xm.gov.cn/dtxx/bwdt/202607/t20260706_3005616.htm" target="_blank" rel="noopener">厦门资源规划局</a>）。</li>
+<li>东渡片区（两口径需区分）：其一为老旧小区改造EPC+O招标段——25个老旧小区、招标段3212户（运营范围4590户），项目总投资约7465万元（建安约6277万元），来自招标公告（<a class="cite" href="https://m.xmhouse.com/news/news_detail.aspx?id=741640" target="_blank" rel="noopener">厦门房网</a>）；其二为东渡板块整体城市更新，据房产门户/媒体披露总投资约98.4亿元、用地约268公顷，涵盖老旧小区整治、老旧厂区搬迁、市政道路、教育配套与生态修复及经营性开发，计划2026.6开工、2027.12建成（<a class="cite" href="https://yc.jiwu.com/news/5821017.html" target="_blank" rel="noopener">吉屋</a>；<a class="cite" href="https://m.toutiao.com/a1852679485279244/" target="_blank" rel="noopener">头条</a>）。<strong>需明确：98.4亿为板块整体口径（含征拆与经营性开发），并非老旧小区改造段投资，二者不可并置误读。</strong></li>
+<li>同安西湖：特建投海湾中标代建，政府源披露代建估算总投资约23.1亿元（不含征拆）、涵盖11个子项目（<a class="cite" href="https://cloud.xm.gov.cn/165/service/2985206.xhtml" target="_blank" rel="noopener">厦门政府云</a>）；片区配套经营性开发据媒体估算规模超百亿元（<strong>媒体口径，存疑</strong>），采用EPC+O一体化招标。</li>
+<li>将军祠：两地块总投资超80亿，1–4月投15.15亿（<a class="cite" href="https://news.qq.com/rain/a/20260713A0AQY700" target="_blank" rel="noopener">腾讯</a>）。</li>
+<li>曾厝垵/中山路：曾厝垵争取进2026城中村改造计划；中山路划入国际级商圈并启动AR数字化改造（<a class="cite" href="https://news.qq.com/rain/a/20260713A0AQY700" target="_blank" rel="noopener">腾讯</a>）。夏新电子→滨北超级总部、原自行车厂→万象城由市属国企主导（<a class="cite" href="https://fj.people.com.cn/BIG5/n2/2024/0304/c181466-40763902.html" target="_blank" rel="noopener">人民网</a>）。</li>
+</ul>
+<h3 class="sub">4. 轻资产切入环节与门槛</h3>
+<p>民企可切入：内容创造（非标商业IP）、产业导入、社区商业运营、智慧运营（CIM/智慧停车）、专业服务（工程检测、招商）。门槛：资源绑定、专业资质、资金信用。央行数据显示2025.12新发放企业贷款加权平均利率约3.1%，为国资及优质企业融资成本基准（<a class="cite" href="https://cpc.people.com.cn/n1/2026/0116/c64387-40646433.html" target="_blank" rel="noopener">人民网-人民日报</a>）；<strong>据媒体测算民营市场化融资成本约5%–7%，较基准高约2–3个百分点——该数字为媒体口径、存疑，且民企实际成本因主体信用差异极大</strong>。央行2026年设1万亿元民营企业再贷款缓解融资难（<a class="cite" href="https://news.cctv.cn/2026/01/16/ARTIUWFt3ZEcZAKSKbLvfI8H260116.shtml" target="_blank" rel="noopener">央视网</a>）。</p>
+<h3 class="sub">5. 机会空白</h3>
+<p>国资不愿/不能做、民企可补位空位：细分运营（长尾资产、夜经济、屋顶经济）、内容IP、专业服务（"工程医院"式检测运维）、集体代运营。新垵村与建发合资建垵城服"国企+村集体"大物业，专业运营环节由专业机构补位，印证空位真实（<a class="cite" href="https://zjt.fujian.gov.cn/hygl/csgl/202512/t20251216_7047008.htm" target="_blank" rel="noopener">福建省住建厅</a>）；武汉华中小龟山"合资共建"5年回收1.5亿亦证混合所有制可跑通（<a class="cite" href="https://new.qq.com/rain/a/20260618A09BIL00" target="_blank" rel="noopener">腾讯</a>）。</p>
+<h3 class="sub">分析</h3>
+<p>厦门"国资统筹+民营配套+集体参与"分层结构根源：①资本属性——重资产长周期强公益环节由财政与城投承担，逐利资本只能轻资产参与；围里联合体国资合计61%、社区39%，民企多以专业分包/运营补位；退化公园等民企集中在轻资产内容运营，未触重资产主导权。②制度接口——特区条例"带现状建筑物和风貌保护要求出让""异地组合供地""附条件出让""容积率奖励""肥瘦搭配"提供政策接口，但"可"非"已"。③实践验证——厦门已跑通"政府+国企+民企"联合体，新人空间真实存在；约束在资源绑定与信用门槛，纯民企单一主体难独立成主角。</p>
+<div class="note"><b>小结</b>　回应 Q3：<strong>新人/新主体有空间且正在扩大</strong>（政策鼓励民间资本、REITs、混合所有制），但定位"分层配套的专业补位者"而非"重资产主角"。量化支撑：农发行273.7亿、国开行80.83亿、城投32个项目/626万㎡、中铁二十二局20049户，均指向"国资与政策性金融兜底"；轻资产运营、内容IP、专业服务与集体代运营是确定性空位。</div>
+<div class="note"><b>📌 数据口径说明</b>
+<p>政府公文/官方媒体（农发行273.7亿、国开行80.83亿、城投626万㎡、中铁20049户、厦门政府云同安西湖23.1亿）作硬数据；中指研究院（经新浪/央广转引）关于央国企主导份额作权威印证；东渡98.4亿、西湖配套"超百亿"、实施主体具体份额拆分(45-50%/<5%)来自房产门户/自媒体/行业机构估算，口径存疑，已降级标注仅作趋势参考。</p>
+</div></section>
+<section id="c5"><h2 class="sec">5. 社会协同与技术风险：过程是否安全</h2><h3 class="sub">📌 论点</h3>
+<p>前四章已论证，厦门城市更新在政策、资金、算账与玩家格局上具备构建"存量时代第二曲线"的基础。但存量更新的成败不只取决于资金与账本，还受两条隐性约束线牵制：一是"人"的协同（社会可接受度），决定更新能否顺利推进；二是"技术"的可靠性，决定更新是否可逆、长期运维成本是否可控。数据显示，厦门在两条线上均有制度与试点探索，但也存在真实矛盾与不可逆风险。本章提出：社会协同与技术可控性，是第二曲线落地的"软地基"与"硬护城河"。</p>
+<h3 class="sub">论据一：社会协同的四条主线</h3>
+<p><strong>① 公众参与与社区议事机制。</strong> 厦门具"共同缔造"传统，政策明确"公众参与、共建共享"并建立平等协商机制（<a class="cite" href="https://xm.gov.cn/zfgb/99833440" target="_blank" rel="noopener">厦门市实施城市更新行动的指导意见（厦府办规〔2022〕11号）</a>）。思明区率先试点社区规划师"陪伴式"服务、与居民座谈定方案（<a class="cite" href="https://cloud.xm.gov.cn/165/service/2659707.xhtml" target="_blank" rel="noopener">社区规划师助力更新</a>）；市资源规划局亦提出基层党组织牵头、多方参与的联席会议机制（<a class="cite" href="https://cloud.xm.gov.cn/165/service/2631609.xhtml" target="_blank" rel="noopener">提案答复</a>）。</p>
+<p><strong>② 征收补偿与安置风险化解。</strong> 厦门国有土地征收规定要求补偿方案公开征求意见不少于30日、超500户须区政府常务会议讨论并开展社会稳定风险评估（<a class="cite" href="https://xm.gov.cn/zfgb/99833953" target="_blank" rel="noopener">征收与补偿规定</a>）。2024年起完善房票制度，由"建房安置"转"买房现房安置"并放开跨区购房（<a class="cite" href="https://xm.gov.cn/zfgb/99833715" target="_blank" rel="noopener">厦府规〔2024〕3号（优化要素资源配置机制实施方案·房票制度）</a>）。但老城片区（同文顶、厦港沙坡尾）因无法就地建安置房，异地安置仍处试点（<a class="cite" href="https://cloud.xm.gov.cn/165/service/2849389.xhtml" target="_blank" rel="noopener">市住建局答复</a>）。</p>
+<p><strong>③ 文化保育与在地认同。</strong> 厦门2025年施行《历史文化名城保护管理办法》，鼓励"微改造、小规模、渐进式"复兴历史街区（<a class="cite" href="https://xm.gov.cn/zfgb/99833881" target="_blank" rel="noopener">保护管理办法</a>）；更新中对50年以上建筑"先普查后征收"（<a class="cite" href="https://www.xm.gov.cn/zfgb/18705092" target="_blank" rel="noopener">保护利用方案</a>）。闽南红砖建筑、嘉庚建筑、骑楼等纳入保护名录，并鼓励原住居民原址生活、避免"空心化"（<a class="cite" href="https://cg.xm.gov.cn/xxgk/zwgkml/zdgkwj/zcfgjd/swjjd/202606/t20260611_3000753.htm" target="_blank" rel="noopener">保护条例解读</a>）。</p>
+<p><strong>④ 集体经济组织与城中村协同治理。</strong> 厦门2023年启动108个城中村全域现代化治理，以共商共治取代大拆大建（<a class="cite" href="https://zjt.fj.gov.cn/xxgk/gzdt/sxdt/202504/t20250409_6850056.htm" target="_blank" rel="noopener">福建住建厅：厦门城中村治理</a>）。《条例（草案）》明确集体建设用地范围内更新项目，经区政府批准，农村集体经济组织及其合作开发单位可作实施主体（<a class="cite" href="https://www.xm.gov.cn/zmhd/myzj/gzcamyzj/202404/P020240402553062740034.docx" target="_blank" rel="noopener">条例草案</a>）。实践中，围里社"统租统管"使房东转为集体经济股东，渐美村设"近邻议事会"让房东与租客协商停车扩容等议题（<a class="cite" href="https://zjt.fj.gov.cn/xxgk/gzdt/sxdt/202504/t20250409_6850056.htm" target="_blank" rel="noopener">同上</a>）。</p>
+<h3 class="sub">论据二：技术风险的五个维度</h3>
+<p><strong>① 修缮不可逆风险。</strong> 同济大学顾祥林团队指出，老建筑加固应坚持"可逆原则"，使延寿措施"方便以后剥离后使用新技术"，碳纤维加固优于传统钢板"打补丁"（<a class="cite" href="https://news.tongji.edu.cn/info/1006/90157.htm" target="_blank" rel="noopener">同济：老建筑延寿</a>）。厦门规定仅C级或D级危房方可改建、D级且无法复原方可重建（<a class="cite" href="https://xm.gov.cn/zfgb/53995330" target="_blank" rel="noopener">历史风貌保护实施规定</a>）。历史建筑普遍面临当年结构材料标准偏低、百年服役后问题暴露的共性挑战。</p>
+<p><strong>② CIM/BIM与数据壁垒。</strong> 厦门CIM平台已汇聚40余部门数据，形成"空间数字底板"，含480平方公里实景模型及38个建设项目BIM模型（<a class="cite" href="https://www.caupd.com/news/dynamics/detail/2503.html" target="_blank" rel="noopener">住建部CIM清单</a>）；智慧管廊通过BIM+GIS数字孪生将应急响应从2小时缩至5分钟、运维成本降20%（<a class="cite" href="http://fgw.fujian.gov.cn/ztzl/szfjzt/cgzs/sjsfsd/202602/t20260204_7088888.htm" target="_blank" rel="noopener">福建数据要素案例</a>）。但有行业观察指出城市生命线建设普遍存在"数据孤岛、部门协同不畅"痛点（<a class="cite" href="https://www.witbee.com.cn/NewsDetail.aspx?ID=2129" target="_blank" rel="noopener">城市生命线痛点</a>）——属行业视角、审慎看待。</p>
+<p><strong>③ 资金测算模型可靠性。</strong> 中指研究院陈文静指出，城中村改造"周期长、资金长期沉淀"，经济效益难平衡，调动市场资金是关键（<a class="cite" href="https://www.stcn.com/article/detail/1170581.html" target="_blank" rel="noopener">证券日报引中指研究院</a>）；中规院范嗣斌亦认为，城市更新由"开发方式"向"运营模式"转变、破解政策堵点仍是主要挑战（<a class="cite" href="https://www.caupd.com/news/notice/detail/2010.html" target="_blank" rel="noopener">中规院</a>）。地方政府规章对不可预见费设明确上限——广州旧改规定不可预见费按3%计、最高5%（<a class="cite" href="https://www.gz.gov.cn/gzzcwjk/gzdata/content/post_9912871.html" target="_blank" rel="noopener">广州住建局办法</a>）。但有商业顾问主张改造预算增20%—30%不可预见费（<a class="cite" href="http://www.pmmarket.cn/tsxz/zczx2/2026/0407/27830.html" target="_blank" rel="noopener">城市更新如何算账</a>）——较权威口径高数倍，属<strong>媒体口径、存疑</strong>，不采纳为本地测算依据。</p>
+<p><strong>④ 运营技术落地。</strong> 智慧停车在厦门已有规模化验证：市级智慧停车平台联网超2000家停车场、泊位53万余个，围里社通过更新新增200个智慧停车位（<a class="cite" href="https://www.xmnn.cn/news/xmxw/202605/t20260512_427843.html" target="_blank" rel="noopener">厦门网</a>；<a class="cite" href="https://fj.people.com.cn/BIG5/n2/2026/0518/c181466-41583355.html" target="_blank" rel="noopener">人民网</a>）。但物业低碳运营仍受制度约束，有媒体样本提出需明确公区"运营控制权"才能纳入碳核算（<a class="cite" href="https://kandianzixun.com/a/oxeelqnqk.html" target="_blank" rel="noopener">小区路灯追太阳</a>）——<strong>媒体口径、存疑</strong>，普适性待验证。</p>
+<p><strong>⑤ 绿色化低碳适配。</strong> 厦门2024年公共建筑节能改造完成58.58万平方米、近三年立项绿色低碳课题约30项（<a class="cite" href="https://cloud.xm.gov.cn/165/service/2929622.xhtml" target="_blank" rel="noopener">市住建局答复</a>）。屋顶光伏在老旧小区试点测算年发电约150万千瓦时（<a class="cite" href="https://sti.xm.gov.cn/kjkw/smkj/95235/103887/202409/P020240904349519515895.pdf" target="_blank" rel="noopener">节能环保社区</a>）——厦门科技局刊载的局部社区样本，口径偏局部、仅供参考。</p>
+<h3 class="sub">分析</h3>
+<p>数据显示，厦门在社会协同上形成"党建引领+社区规划师+居民议事+集体经济组织"的多层治理骨架，技术上完成CIM底座与智慧停车等规模化试点，制度供给相对完整。但多元观点提示三类张力：其一，公众参与虽降低对抗、提升合法性，却拉长决策周期、提高交易成本，与算账时效存在张力；其二，技术风险核心是"不可逆性"与"信息不对称"——历史建筑错误修缮不可挽回，CIM/BIM数据壁垒抬高协同成本；其三，资金测算模型在租金下行、土地续期不明朗下可靠性下降，权威口径（不可预见费3%—5%）与商业估算（20%—30%）差异显著。本报告认为，存量更新真正壁垒不在资金端，而在"社会可接受度×技术可控性"乘积效应。</p>
+<div class="note"><b>小结</b>　厦门城市更新第二曲线，前序已论证资金与账本可行；本章表明其能否走通，取决于社会协同"软地基"（公众参与、公平补偿、文化保育、集体协同）与技术风险"硬护城河"（修缮可逆、数据互通、模型可靠、运营可落地、低碳适配）是否同时成立。任一失守都将侵蚀前序的资金持续性与账本平衡性，并为第6章"标杆路径可迁移性"提出前提：可迁移的不只是模式，更是两套约束条件的可复制程度。</div>
+<div class="note"><b>📌 数据口径说明</b>
+<p>本章引用中，以下来源属房产门户/自媒体/行业机构估算性质，其量化断言已作降级标注：</p>
+<ul class="dots">
+<li>pmmarket.cn（商业地产顾问，主张改造预算增20%—30%不可预见费）属<strong>媒体口径、存疑</strong>，与广州住建局规章明确的3%—5%不可预见费上限存在量级差异，不采纳为本地测算依据；</li>
+<li>kandianzixun.com（自媒体样本，万科物业公区照明降幅）属<strong>媒体口径、存疑</strong>；</li>
+<li>sti.xm.gov.cn社区调研PDF（屋顶光伏150万千瓦时）为厦门科技局刊载的局部社区样本，口径偏局部、仅供参考；</li>
+<li>witbee.com.cn（行业观察，数据孤岛痛点）属行业视角、审慎看待。</li>
+</ul>
+<p>上述弱源量化断言均未单独作为结论依据。权威硬数据均引自厦门市政府及下属部门、福建省相关部门、住建部、中指研究院、中规院及高校研究等官方/权威来源。</p>
+</div></section>
+<section id="c6"><h2 class="sec">6. 标杆路径的可迁移性：学得来吗</h2><h3 class="sub">📌 论点</h3>
+<p>国内城市更新标杆城市已形成一套可迁移的「机制工具箱」——微改造代替大拆大建、国企平台统筹、公众参与共同缔造、社会资本运营反哺、REITs/基金退出闭环等。但厦门受本岛老城特别抑制区（减量、控新增住宅）、国资统筹主导、闽台「城建城创」与侨乡红砖厝风貌管控、财政依赖度高而社会资本薄弱等结构性约束，必须「选择性迁移＋本地化改造」，不存在直接复制。</p>
+<h3 class="sub">论据</h3>
+<h3 class="sub">一、四个标杆的可迁移核心机制</h3>
+<p><strong>深圳</strong>以「国资统筹+市场化平衡」推进城中村改造。2024年深圳市政府办公厅印发《关于积极稳步推进城中村改造实现高质量发展的实施意见》，明确拆除新建、整治提升、拆整结合三类方式，并将一级开发由政府主导、土地净地入库后公开出让，实现「一二级分离」(<a class="cite" href="https://www.sz.gov.cn/zfgb/2024/gb1330/content/post_11276279.html" target="_blank" rel="noopener">深圳实施意见</a>)。数据显示，深圳2024年开工改造老旧小区202个、惠及约8.2万户(<a class="cite" href="https://www.nbd.com.cn/articles/2025-05-28/3891309.html" target="_blank" rel="noopener">深圳官方数据·每经</a>)。其可迁移机制在于「国资/政府统筹+多方式分类改造+资金综合平衡」，但早期「市场主导一二级联动」模式已因成本高企而转向政府主导(<a class="cite" href="https://www.toutiao.com/article/7324355506884559372/" target="_blank" rel="noopener">南方周末·今日头条</a>)。</p>
+<p><strong>上海</strong>以「强规划管控+风貌保护+15分钟社区生活圈」著称。《上海市城市更新条例》确立「留改拆并举、以保留保护为主」与更新统筹主体遴选机制(<a class="cite" href="https://ghzyj.sh.gov.cn/yhyshjxd/zcgjx/csgx/20251226/1dbc7ff07b0440c788ad4e142f73f6c9.html" target="_blank" rel="noopener">上海条例</a>)；2026年行动方案进一步以「三师联创」机制推动黄浦江两岸、老城厢等更新(<a class="cite" href="https://ghzyj.sh.gov.cn/zcwj/zhl/20260312/9c7de5f29d9142858506fa3d80c27c2b.html" target="_blank" rel="noopener">上海2026行动方案</a>)。可迁移机制：区域更新统筹主体、社区规划师/三师制度、历史文化保护下的精细化管控。</p>
+<p><strong>广州</strong>以永庆坊「绣花功夫」微改造为标志。恩宁路项目采取「政府主导、市场运作、居民参与」模式，通过BOT引入社会资本（广州万科）运营15—25年，并成立「共同缔造」委员会推动公众参与(<a class="cite" href="https://www.lw.gov.cn/yshj/sdpt/wslhlq/ptfc/content/post_9053243.html" target="_blank" rel="noopener">永庆坊·荔湾政府</a>)。数据显示，永庆坊自2021年至今吸引游客超5000万人次，二期带动经济收益过百亿(<a class="cite" href="https://ghzyj.gz.gov.cn/gkmlpt/content/10/10183/post_10183157.html" target="_blank" rel="noopener">广州规划资源局</a>)。可迁移机制：微改造代替大拆大建、共同缔造公众参与、国企平台+社会资本运营反哺。</p>
+<p><strong>北京</strong>以「劲松模式」破解老旧小区长效运营。朝阳区引入愿景集团以「改造+运营」整体参与劲松北社区，盘活1000余平方米闲置空间，采取「先尝后买」培育居民付费意识，前期投入约3000万元(<a class="cite" href="https://www.ndrc.gov.cn/xwdt/ztzl/czljxqgz/202112/t20211206_1306955.html" target="_blank" rel="noopener">国家发改委</a>)。可迁移机制：盘活存量房屋+物业运营反哺、微利可持续、EPC+O一体化实施。</p>
+<h3 class="sub">二、向厦门迁移的适配性与边界</h3>
+<p>厦门的约束条件在法律与实践中已明确。《厦门经济特区城市更新条例》划定「本岛老城更新改造特别抑制区」，要求遵循减量原则、严格控制新增住宅、采用小规模渐进式更新(<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202412/t20241219_288346.htm" target="_blank" rel="noopener">厦门人大条例</a>)；《厦门市国土空间规划管理技术规定》补充规定进一步禁止抑制区内大拆大建(<a class="cite" href="https://cloud.xm.gov.cn/165/service/2837774.xhtml" target="_blank" rel="noopener">厦门资源规划局</a>)。同时，《厦门历史文化名城保护条例》将闽南红砖建筑、嘉庚建筑、骑楼、华侨文化与涉台文物列为重点保护对象(<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202512/t20251231_386450.htm" target="_blank" rel="noopener">厦门历史文化名城保护条例</a>)。在资金端，厦门市住建局披露，2025年争取城市更新中央预算内投资项目4个、获批3303万元，国开行已下放8个城中村改造专项借款273.7亿元，并「大力推进市政停车REITs工作，打通投资-建设-运营-退出闭环」(<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">厦门住建局答复</a>)——显示财政与政策性金融托底、社会资本与REITs退出仍处于培育期。</p>
+<h3 class="sub">判断矩阵</h3>
+<table>
+<thead><tr>
+<th>标杆机制</th>
+<th>代表城市</th>
+<th>厦门适配判断</th>
+<th>主要依据/边界</th>
+</tr></thead><tbody>
+<tr>
+<td>微改造代替大拆大建</td>
+<td>广州、上海</td>
+<td>学得来</td>
+<td>本岛老城抑制区本就禁止大拆大建、要求小规模渐进式</td>
+</tr>
+<tr>
+<td>国企平台统筹/政府指定实施主体</td>
+<td>深圳、上海、广州</td>
+<td>学得来</td>
+<td>《条例》已法定化政府引导+市场运作、可指定实施主体</td>
+</tr>
+<tr>
+<td>公众参与/共同缔造</td>
+<td>广州、上海</td>
+<td>学得来（须做实）</td>
+<td>《条例》设公众参与机制，但需从纸面落到社区议事</td>
+</tr>
+<tr>
+<td>风貌管控下活化利用</td>
+<td>上海、广州</td>
+<td>须改造后学</td>
+<td>须叠加闽台红砖厝/侨乡/涉台文物等厦门独有管控</td>
+</tr>
+<tr>
+<td>社会资本物业运营反哺（微利可持续）</td>
+<td>北京劲松</td>
+<td>须改造后学</td>
+<td>厦门社会资本薄弱，需「政府+国企+民企」协同先培育</td>
+</tr>
+<tr>
+<td>REITs/基金退出闭环</td>
+<td>北京改造产业园REIT、国务院支持</td>
+<td>须改造后学</td>
+<td>厦门市政停车REITs刚启动，资产培育与运营需时</td>
+</tr>
+<tr>
+<td>大拆大建式城中村规模化改造、市场主导一二级联动</td>
+<td>深圳早期</td>
+<td>学不来</td>
+<td>抑制区禁大拆大建、控新增住宅；且深圳旧模式已转向政府主导</td>
+</tr>
+</tbody></table>
+<h3 class="sub">分析</h3>
+<p>标杆机制的本质是「工具」而非「模板」。数据显示，广州永庆坊、北京劲松均依托较强的消费力或市场化条件（CBD区位、文旅流量），而厦门本岛老城面临减量约束与较弱的社会资本，难以直接复制其「流量变现」路径。本报告认为，厦门更宜以「国资统筹兜底重资产+专业民营运营商切入轻资产内容」的分层补位逻辑承接标杆经验——这与本报告第4章「新人/新主体定位分层配套补位者」的判断一致。在退出端，中央文件明确「支持符合条件的城市更新项目发行基础设施REITs」(<a class="cite" href="https://new.qq.com/rain/a/20240802A06X7300" target="_blank" rel="noopener">国务院文件·腾讯转载</a>)，北京「首单改造产业园REIT」（金隅智造工场）已打通「投资-运营-退出」路径(<a class="cite" href="https://finance.sina.cn/2024-12-26/detail-ineauzhn7777056.d.html" target="_blank" rel="noopener">上海证券报</a>)，但厦门要形成可证券化的持有型资产，仍需先补齐运营现金流这一前提。</p>
+<div class="note"><b>小结</b>　回扣决策逻辑spine：标杆城市证明「第二曲线」存在可行路径，但厦门能否「学得来」取决于约束匹配——需求真实（第1章）、资金短期可持续长期看闭环（第2章）、账靠复合收益+制度红利算平（第3章）、主体定位分层补位（第4章）、社会协同与技术风险双约束（第5章）。结论：标杆提供工具箱，厦门必须按自身约束「选择性迁移+本地化改造」，不存在直接复制；可优先迁移微改造、国资统筹、共同缔造三类「学得来」机制，对风貌活化、社会资本反哺、REITs退出三类「须改造后学」机制则需在本地化改造中逐步培育。</div>
+<div class="note"><b>📌 数据口径说明</b>
+<p>本章引述「国务院支持城市更新项目发行REITs」一条，底层政策为中共中央办公厅、国务院办公厅《关于持续推进城市更新行动的意见》，网页链接为门户媒体转载，非政府官网原文；其余量化硬数据（如深圳8.2万户、永庆坊5000万人次、劲松3000万元、厦门273.7亿元专项借款等）均来自政府官网或国家部委发布，保留为权威硬数据。房产门户/自媒体关于厦门湖里区投资额的量化断言未作为关键论据使用，已降级处理。</p>
+</div></section>
+<section id="conc"><h2 class="sec">结论</h2><div class="card card-alt"><p>综合六章研究，厦门城市更新在不动产存量时代具备成为“第二曲线”的潜力，但前提是“制度红利+资本闭环+社会协同+技术可控”四要件齐备，且须按本地约束选择性迁移标杆经验——这与引言提出的决策逻辑 spine 首尾呼应。</p>
+<p>关键发现如下：第一，需求真实。国家、省、市三级专项规划与特区条例将更新量化为带考核、带资金的硬任务（<a class="cite" href="https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202607/t20260714_7177697.htm" target="_blank" rel="noopener">福建省政府</a>），但本岛老城特别抑制区划定了减量红线（<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202412/t20241219_288346.htm" target="_blank" rel="noopener">厦门人大</a>）。第二，资金“短期可持续、长期看闭环”——财政与政策性金融托底快速扩大，厦门已落地农发行专项借款 273.7 亿元等真实资金（<a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">厦门住建局</a>），但财政占比仍达 60%—70%，社会资本普遍观望（<a class="cite" href="https://www.ndrc.gov.cn/wsdwhfz/202508/t20250818_1399868.html" target="_blank" rel="noopener">国家发改委</a>）。第三，账在组合包层面可算平、单一运营账难行，行业平均回收期达 8.5 年、部分空置率超 30%（<a class="cite" href="http://www.zgglzx.cn/article/678" target="_blank" rel="noopener">前瞻产业研究院</a>）。第四，新主体定位“分层配套补位者”，国资兜底重资产、民营与专业运营商切入轻资产（<a class="cite" href="https://www.fujian.gov.cn/zwgk/ztzl/gjcjgxgg/xld/202503/t20250320_6785574.htm" target="_blank" rel="noopener">福建省政府</a>）。第五，社会协同与技术风险构成“软地基”与“硬护城河”，任一失守都将侵蚀资金持续性与账本平衡性（<a class="cite" href="https://zjt.fj.gov.cn/xxgk/gzdt/sxdt/202504/t20250409_6850056.htm" target="_blank" rel="noopener">福建省住建厅</a>）。第六，标杆城市提供可迁移“机制工具箱”，但厦门受抑制区、闽台风貌管控等约束，须选择性迁移而非直接复制（<a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202512/t20251231_386450.htm" target="_blank" rel="noopener">厦门人大</a>）。</p>
+<p>未来应重点培育运营现金流以支撑 REITs 退出闭环，并推动社会资本从观望转向入场。综上，厦门城市更新的“第二曲线”并非天赋，而是一项制度工程——它是否成立，取决于上述四要件能否在本地约束下被同时满足。</p></div></section>
+<section id="refs"><h2 class="sec">参考文献（按类别）</h2><ul class="refs"><li class="cat">政策法规与政府公文</li>
+<li>厦门经济特区城市更新条例, 2024, 厦门市人民代表大会常务委员会 <a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202412/t20241219_288346.htm" target="_blank" rel="noopener">链接</a></li>
+<li>厦门经济特区厦门历史文化名城保护条例, 2025, 厦门市人民代表大会常务委员会 <a class="cite" href="https://www.xmrd.gov.cn/xwzx/qwfb/202512/t20251231_386450.htm" target="_blank" rel="noopener">链接</a></li>
+<li>福建省“十五五”城市更新规划（闽政〔2026〕9号）, 2026, 福建省人民政府 <a class="cite" href="https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202607/t20260714_7177697.htm" target="_blank" rel="noopener">链接</a></li>
+<li>城市更新“十五五”规划（国发〔2026〕12号）, 2026, 国务院办公厅 <a class="cite" href="https://www.gov.cn/zhengce/202605/content_7070588.htm" target="_blank" rel="noopener">链接</a></li>
+<li>国新办吹风会：城市更新“十五五”规划有关情况, 2026, 国务院新闻办公室 <a class="cite" href="https://www.gov.cn/zhengce/202605/content_7069180.htm" target="_blank" rel="noopener">链接</a></li>
+<li>超长期特别国债支持城市地下管网改造, 2026, 中国政府网 <a class="cite" href="https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/202606/content_7071519.htm" target="_blank" rel="noopener">链接</a></li>
+<li>关于开展2025年度中央财政支持实施城市更新行动的通知（财办建〔2025〕11号）, 2025, 财政部/住房城乡建设部 <a class="cite" href="https://www.gov.cn/zhengce/zhengceku/202504/content_7017720.htm" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市“十五五”金融促民间投资（厦府办规〔2026〕4号）, 2026, 厦门市人民政府 <a class="cite" href="https://www.xm.gov.cn/zfgb/99833996" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市实施城市更新行动的指导意见（厦府办规〔2022〕11号）, 2022, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/zfgb/99833440" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市国有土地上房屋征收与补偿若干规定, 2023, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/zfgb/99833953" target="_blank" rel="noopener">链接</a></li>
+<li>优化要素资源配置机制实施方案·房票制度（厦府规〔2024〕3号）, 2024, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/zfgb/99833715" target="_blank" rel="noopener">链接</a></li>
+<li>厦门历史文化名城保护管理办法, 2025, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/zfgb/99833881" target="_blank" rel="noopener">链接</a></li>
+<li>厦门历史风貌建筑保护利用方案, 2024, 厦门市人民政府 <a class="cite" href="https://www.xm.gov.cn/zfgb/18705092" target="_blank" rel="noopener">链接</a></li>
+<li>厦门历史风貌保护实施规定, 2019, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/zfgb/53995330" target="_blank" rel="noopener">链接</a></li>
+<li>厦门经济特区城市更新条例解读（肥瘦搭配/容积率奖励）, 2025, 厦门市资源规划局 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2919283.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市国土空间规划管理技术规定补充规定（本岛老城抑制区）, 2024, 厦门市资源规划局 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2837774.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>深圳市关于积极稳步推进城中村改造实现高质量发展的实施意见, 2024, 深圳市人民政府 <a class="cite" href="https://www.sz.gov.cn/zfgb/2024/gb1330/content/post_11276279.html" target="_blank" rel="noopener">链接</a></li>
+<li>上海市城市更新条例, 2025, 上海市规划和自然资源局 <a class="cite" href="https://ghzyj.sh.gov.cn/yhyshjxd/zcgjx/csgx/20251226/1dbc7ff07b0440c788ad4e142f73f6c9.html" target="_blank" rel="noopener">链接</a></li>
+<li>上海市城市更新2026行动方案（三师联创）, 2026, 上海市规划和自然资源局 <a class="cite" href="https://ghzyj.sh.gov.cn/zcwj/zhl/20260312/9c7de5f29d9142858506fa3d80c27c2b.html" target="_blank" rel="noopener">链接</a></li>
+<li>广州市旧村改造办法（不可预见费3%-5%）, 2024, 广州市人民政府 <a class="cite" href="https://www.gz.gov.cn/gzzcwjk/gzdata/content/post_9912871.html" target="_blank" rel="noopener">链接</a></li>
+<li>厦门经济特区城市更新条例（草案·集体建设用地实施主体）, 2024, 厦门市人民政府 <a class="cite" href="https://www.xm.gov.cn/zmhd/myzj/gzcamyzj/202404/P020240402553062740034.docx" target="_blank" rel="noopener">链接</a></li>
+<li>中共中央办公厅 国务院办公厅《关于持续推进城市更新行动的意见》, 2024, 中共中央办公厅/国务院办公厅 <a class="cite" href="https://new.qq.com/rain/a/20240802A06X7300" target="_blank" rel="noopener">链接</a></li>
+<li class="cat">政府数据与部门答复</li>
+<li>厦门市城市更新专项规划（2025—2035年）编制, 2025, 厦门市资源规划局 <a class="cite" href="https://zygh.xm.gov.cn/zfxxgk/zfxxgkml/zhxx/tajy/202604/t20260409_2990084.htm" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市资源规划局答复函（片区/资金）, 2025, 厦门市资源规划局 <a class="cite" href="https://zygh.xm.gov.cn/zfxxgk/zfxxgkml/zhxx/tajy/202605/t20260513_2995890.htm" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市住建局提案答复（融资与民企参与）, 2026, 厦门市住房保障和房屋管理局 <a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006494.htm" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市住建局答复（城投32项目/626万㎡）, 2026, 厦门市住房保障和房屋管理局 <a class="cite" href="https://szjj.xm.gov.cn/zwgk/zfxxgk/gknr/zhxx/202607/t20260710_3006493.htm" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市住建局答复（异地安置试点）, 2026, 厦门市住房保障和房屋管理局 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2849389.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市住建局答复（公共建筑节能改造）, 2025, 厦门市住房保障和房屋管理局 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2929622.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市住建局社区规划师提案答复, 2024, 厦门市住房保障和房屋管理局 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2631609.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市社区规划师助力更新, 2024, 厦门市住房保障和房屋管理局 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2659707.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市政府文字实录（附条件出让）, 2025, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/ftzb/szgjjdxmjjtqcsgxtl/wzsl/index_11972.htm" target="_blank" rel="noopener">链接</a></li>
+<li>同安西湖代建项目, 2026, 厦门市政府云 <a class="cite" href="https://cloud.xm.gov.cn/165/service/2985206.xhtml" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市十五五规划纲要纳入更新（同文顶/东渡）, 2026, 福建省发展和改革委员会 <a class="cite" href="https://fgw.fujian.gov.cn/zwgk/xwdt/sxdt/202604/t20260422_7130053.htm" target="_blank" rel="noopener">链接</a></li>
+<li>福建省住建厅：台湾团队引入城建城创, 2025, 福建省住房和城乡建设厅 <a class="cite" href="https://zjt.fujian.gov.cn//xxgk/rdjyhzxtabl/rdjyblqk/202605/t20260528_7153426.htm" target="_blank" rel="noopener">链接</a></li>
+<li>福建省住建厅：厦门城中村治理, 2024, 福建省住房和城乡建设厅 <a class="cite" href="https://zjt.fj.gov.cn/xxgk/gzdt/sxdt/202504/t20250409_6850056.htm" target="_blank" rel="noopener">链接</a></li>
+<li>福建省住建厅：新垵村“国企+村集体”大物业, 2025, 福建省住房和城乡建设厅 <a class="cite" href="https://zjt.fujian.gov.cn/hygl/csgl/202512/t20251216_7047008.htm" target="_blank" rel="noopener">链接</a></li>
+<li>海沧区乡村社区改造（台湾团队）, 2026, 海沧区人民政府 <a class="cite" href="https://www.haicang.gov.cn/xx/zdxxgk/zdxxgk/rdzx/zxgz/202604/t20260423_1145754.htm" target="_blank" rel="noopener">链接</a></li>
+<li>湖里区“特区·1980”创意产业园, 2025, 湖里区人民政府 <a class="cite" href="https://www.huli.gov.cn/zwgk/hlyw/202504/t20250427_1097957.htm" target="_blank" rel="noopener">链接</a></li>
+<li>湖里区老厂房改造（投资近7亿）, 2024, 湖里区人民政府 <a class="cite" href="https://www.huli.gov.cn/zwgk/bmdt/202409/t20240906_1067725.htm" target="_blank" rel="noopener">链接</a></li>
+<li>围里社区联合体（中建四局+湖里国投+围里）, 2025, 福建省人民政府 <a class="cite" href="https://www.fujian.gov.cn/zwgk/ztzl/gjcjgxgg/xld/202503/t20250320_6785574.htm" target="_blank" rel="noopener">链接</a></li>
+<li>五通/围里社区改造（省政府）, 2024, 福建省人民政府 <a class="cite" href="https://www.fujian.gov.cn/zwgk/ztzl/gjcjgxgg/dt/202411/t20241128_6580502.htm" target="_blank" rel="noopener">链接</a></li>
+<li>五通社区城中村改造（农发行/国开行专项借款）, 2026, 厦门广播电视集团 <a class="cite" href="https://www.xmtv.cn/xmtv/2026-02-02/9742dcdc55c2ca1f.html" target="_blank" rel="noopener">链接</a></li>
+<li>五通社区（国开行授信）, 2026, 厦门广播电视集团 <a class="cite" href="https://www.xmtv.cn/xmtv/2026-02-07/e8e37c7cf04671d9.html" target="_blank" rel="noopener">链接</a></li>
+<li>广州永庆坊项目（荔湾区政府）, 2021, 广州市荔湾区人民政府 <a class="cite" href="https://www.lw.gov.cn/yshj/sdpt/wslhlq/ptfc/content/post_9053243.html" target="_blank" rel="noopener">链接</a></li>
+<li>广州永庆坊经济数据, 2024, 广州市规划和自然资源局 <a class="cite" href="https://ghzyj.gz.gov.cn/gkmlpt/content/10/10183/post_10183157.html" target="_blank" rel="noopener">链接</a></li>
+<li>北京劲松模式, 2021, 国家发展和改革委员会 <a class="cite" href="https://www.ndrc.gov.cn/xwdt/ztzl/czljxqgz/202112/t20211206_1306955.html" target="_blank" rel="noopener">链接</a></li>
+<li>高国力：进一步发挥城市更新的拉动效应, 2025, 国家发展和改革委员会 <a class="cite" href="https://www.ndrc.gov.cn/wsdwhfz/202508/t20250818_1399868.html" target="_blank" rel="noopener">链接</a></li>
+<li>2025年度中央财政支持实施城市更新行动评选结果公示, 2025, 财政部/住房城乡建设部（人民网转载） <a class="cite" href="https://cpc.people.com.cn/n1/2025/0605/c64387-40494311.html" target="_blank" rel="noopener">链接</a></li>
+<li>厦门老旧小区改造完成情况, 2024, 厦门市人民政府 <a class="cite" href="https://xm.gov.cn/jdhy/xwfbh/xmzwndbc/" target="_blank" rel="noopener">链接</a></li>
+<li>福建数据要素案例（智慧管廊）, 2026, 福建省发展和改革委员会 <a class="cite" href="https://fgw.fujian.gov.cn/ztzl/szfjzt/cgzs/sjsfsd/202602/t20260204_7088888.htm" target="_blank" rel="noopener">链接</a></li>
+<li>住建部CIM平台清单（厦门）, 2024, 中国城市规划设计研究院 <a class="cite" href="https://www.caupd.com/news/dynamics/detail/2503.html" target="_blank" rel="noopener">链接</a></li>
+<li class="cat">权威媒体</li>
+<li>光明日报：十五五城市更新规划, 2026, 光明日报 <a class="cite" href="https://news.gmw.cn/2026-06/09/content_38818085.htm" target="_blank" rel="noopener">链接</a></li>
+<li>经济日报：鼓浪屿世界遗产保护, 2020, 经济日报 <a class="cite" href="http://paper.ce.cn/jjrb/page/1/2020-12/20/09/2020122009_pdf.pdf" target="_blank" rel="noopener">链接</a></li>
+<li>人民网：湖里老工业区改造, 2017, 人民网 <a class="cite" href="https://finance.people.com.cn/n1/2017/0419/c1004-29222420.html" target="_blank" rel="noopener">链接</a></li>
+<li>人民网青年网：鼓浪屿过度商业化, 2017, 人民网 <a class="cite" href="https://qnzs.youth.cn/jsxw/201709/t20170914_10715503.htm" target="_blank" rel="noopener">链接</a></li>
+<li>中国城市报：厦门2026约500项目/1800亿, 2026, 中国城市报 <a class="cite" href="https://paper.people.com.cn/zgcsb/pc/attachement/202603/23/d35337a1-6fc1-41c5-83f5-ee45cc740368.pdf" target="_blank" rel="noopener">链接</a></li>
+<li>人民网：多部门三方面抓手推动城市更新, 2026, 人民网 <a class="cite" href="https://finance.people.com.cn/BIG5/n1/2026/0608/c1004-40736222.html" target="_blank" rel="noopener">链接</a></li>
+<li>央视网：城市更新十五五规划带动十万亿投资, 2026, 央视网 <a class="cite" href="https://finance.cctv.com/2026/05/29/ARTI1cAHuebbYX38Lna97haL260529.shtml" target="_blank" rel="noopener">链接</a></li>
+<li>新华网：城市更新范式变革, 2026, 瞭望/新华网 <a class="cite" href="https://lw.xinhuanet.com/20260610/0eca8d8a6e3649ca8bd2e4e21f767938/c.html" target="_blank" rel="noopener">链接</a></li>
+<li>人民网福建：同文顶首开区, 2026, 人民网 <a class="cite" href="https://fj.people.com.cn/BIG5/n2/2026/0529/c181466-41595428.html" target="_blank" rel="noopener">链接</a></li>
+<li>人民网福建：智慧停车, 2026, 人民网 <a class="cite" href="https://fj.people.com.cn/BIG5/n2/2026/0518/c181466-41583355.html" target="_blank" rel="noopener">链接</a></li>
+<li>人民网：央行贷款利率/民企再贷款, 2026, 人民网 <a class="cite" href="https://cpc.people.com.cn/n1/2026/0116/c64387-40646433.html" target="_blank" rel="noopener">链接</a></li>
+<li>央视网：民企再贷款1万亿, 2026, 央视网 <a class="cite" href="https://news.cctv.cn/2026/01/16/ARTIUWFt3ZEcZAKSKbLvfI8H260116.shtml" target="_blank" rel="noopener">链接</a></li>
+<li>央视：亚朵入驻沙坡尾, 2025, 央视 <a class="cite" href="https://local.cctv.com/2025/03/18/ARTI61oAF3fvpQ6HaKqE7auH250318.shtml" target="_blank" rel="noopener">链接</a></li>
+<li>中国网：翔安东园社区闽台乡创, 2025, 中国网 <a class="cite" href="https://big5.china.com.cn/gate/big5/zw.china.com.cn/2025-06/24/content_117945314.shtml" target="_blank" rel="noopener">链接</a></li>
+<li>人民网福建：夏新电子/原自行车厂更新, 2024, 人民网 <a class="cite" href="https://fj.people.com.cn/BIG5/n2/2024/0304/c181466-40763902.html" target="_blank" rel="noopener">链接</a></li>
+<li>人民网：彭州龙兴寺片区, 2026, 人民网 <a class="cite" href="https://sc.people.com.cn/n2/2026/0213/c345167-41502210.html" target="_blank" rel="noopener">链接</a></li>
+<li>福建日报：中铁二十二局老旧小区EPC, 2026, 福建日报 <a class="cite" href="https://fjrb.fjdaily.com/pc/con/202606/11/content_541211.html" target="_blank" rel="noopener">链接</a></li>
+<li>福建日报：老旧厂房主题街区, 2024, 福建日报 <a class="cite" href="https://share.fjdaily.com/displayTemplate/news/newsDetail/1157/2170622.html?isView=true" target="_blank" rel="noopener">链接</a></li>
+<li>厦门网：智慧停车, 2026, 厦门网 <a class="cite" href="https://www.xmnn.cn/news/xmxw/202605/t20260512_427843.html" target="_blank" rel="noopener">链接</a></li>
+<li>每日经济新闻：深圳老旧小区改造数据, 2025, 每日经济新闻 <a class="cite" href="https://www.nbd.com.cn/articles/2025-05-28/3891309.html" target="_blank" rel="noopener">链接</a></li>
+<li>新华网：华夏金隅智造工场REIT, 2025, 新华网 <a class="cite" href="http://www.xinhuanet.com/finance/20250312/102cf50ca7fe46baa627b550324346dc/c.html" target="_blank" rel="noopener">链接</a></li>
+<li>经济参考报：华夏金隅智造工场REIT详情, 2025, 经济参考报 <a class="cite" href="http://dz.jjckb.cn/www/pages/webpage2009/html/2025-02/26/content_104921.htm" target="_blank" rel="noopener">链接</a></li>
+<li class="cat">学术与研究机构</li>
+<li>前瞻产业研究院：城市更新全流程实战指南, 2024, 前瞻产业研究院 <a class="cite" href="http://www.zgglzx.cn/article/678" target="_blank" rel="noopener">链接</a></li>
+<li>中指研究院（新浪财经转引）：央国企拿地份额, 2026, 中指研究院 <a class="cite" href="https://finance.sina.com.cn/roll/2026-01-09/doc-inhftcfr0493639.shtml" target="_blank" rel="noopener">链接</a></li>
+<li>中指研究院（证券日报转引）：城中村改造周期, 2025, 中指研究院/证券日报 <a class="cite" href="https://www.stcn.com/article/detail/1170581.html" target="_blank" rel="noopener">链接</a></li>
+<li>中国城市规划设计研究院：城市更新运营转变, 2024, 中国城市规划设计研究院 <a class="cite" href="https://www.caupd.com/news/notice/detail/2010.html" target="_blank" rel="noopener">链接</a></li>
+<li>同济大学：老建筑延寿可逆原则, 2023, 同济大学 <a class="cite" href="https://news.tongji.edu.cn/info/1006/90157.htm" target="_blank" rel="noopener">链接</a></li>
+<li>博为国际：城市更新复合商业模式, 2024, 博为国际 <a class="cite" href="https://bovor-plan.net/Article/detail/id/1098.html" target="_blank" rel="noopener">链接</a></li>
+<li>厦门市科技局：屋顶光伏社区样本, 2024, 厦门市科学技术局 <a class="cite" href="https://sti.xm.gov.cn/kjkw/smkj/95235/103887/202409/P020240904349519515895.pdf" target="_blank" rel="noopener">链接</a></li>
+<li class="cat">行业媒体与门户/自媒体（弱源·审慎引用）</li>
+<li>21世纪经济报道：城市更新十五五规划支持专项债, 2026, 21世纪经济报道 <a class="cite" href="https://www.21jingji.com/article/20260528/herald/dcf651b45b1f30a98a6befbda442006a.html" target="_blank" rel="noopener">链接</a></li>
+<li>证券时报：城市更新标杆（金隅/中海大吉巷）, 2025, 证券时报 <a class="cite" href="https://www.stcn.com/article/detail/2838016.html" target="_blank" rel="noopener">链接</a></li>
+<li>上海证券报（新浪）：首单改造产业园REIT, 2024, 上海证券报 <a class="cite" href="https://finance.sina.cn/2024-12-26/detail-ineauzhn7777056.d.html" target="_blank" rel="noopener">链接</a></li>
+<li>中国金融新闻网：金隅智造工场REIT, 2025, 中国金融新闻网 <a class="cite" href="https://www.cnstock.com/commonDetail/366479" target="_blank" rel="noopener">链接</a></li>
+<li>澎湃新闻：多部门联动破解资金难题, 2025, 澎湃新闻 <a class="cite" href="https://m.thepaper.cn/newsDetail_forward_30921784" target="_blank" rel="noopener">链接</a></li>
+<li>澎湃新闻：招商蛇口海上世界, 2025, 澎湃新闻 <a class="cite" href="https://thepaper.cn/newsDetail_forward_32940353" target="_blank" rel="noopener">链接</a></li>
+<li>澎湃新闻：张志红专访, 2026, 澎湃新闻 <a class="cite" href="https://m.thepaper.cn/newsDetail_forward_32839623" target="_blank" rel="noopener">链接</a></li>
+<li>甘肃省政务服务网：专项债新机制解读（国办发〔2024〕52号）, 2025, 甘肃省政务服务网 <a class="cite" href="https://zwfw.gansu.gov.cn/gannan/tsfw/qyrzyqzq/zczx/zc/art/2025/art_704ff4e859f9441486ca900e0420c8c8.html" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：石晓冬详解四大挑战, 2025, 腾讯新闻/今日头条 <a class="cite" href="https://www.toutiao.com/article/7659389520403644962/" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：深圳模式转向政府主导, 2024, 腾讯新闻 <a class="cite" href="https://www.toutiao.com/article/7324355506884559372/" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：五缘湾湿地公园TOD, 2024, 腾讯新闻 <a class="cite" href="https://www.toutiao.com/article/7373994467528999464" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：江苏片区统筹破解困局, 2025, 腾讯新闻 <a class="cite" href="https://www.toutiao.com/article/7651802695682785835" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：武汉华中小龟山合资共建, 2026, 腾讯新闻 <a class="cite" href="https://new.qq.com/rain/a/20260618A09BIL00" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：将军祠/曾厝垵更新, 2026, 腾讯新闻 <a class="cite" href="https://news.qq.com/rain/a/20260713A0AQY700" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：中指研究院代建报告, 2026, 腾讯新闻/央广网 <a class="cite" href="https://new.qq.com/rain/a/20260131A02IH900?refer=cp_1009" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：国务院支持城市更新REITs, 2024, 腾讯新闻 <a class="cite" href="https://new.qq.com/rain/a/20240802A06X7300" target="_blank" rel="noopener">链接</a></li>
+<li>腾讯新闻：瞭望投建运一体化算长远账, 2026, 腾讯新闻/瞭望 <a class="cite" href="https://new.qq.com/rain/a/20260622A0A6LW00" target="_blank" rel="noopener">链接</a></li>
+<li>海峡导报：建发系全周期覆盖, 2026, 海峡导报 <a class="cite" href="https://m.taihainet.com/news/xmnews/ldjj/2026-06-02/2860951.html" target="_blank" rel="noopener">链接</a></li>
+<li>厦门房网：东渡EPC+O招标, 2025, 厦门房地产联合网 <a class="cite" href="https://m.xmhouse.com/news/news_detail.aspx?id=741640" target="_blank" rel="noopener">链接</a></li>
+<li>吉屋网：东渡板块整体更新98.4亿, 2025, 吉屋网 <a class="cite" href="https://yc.jiwu.com/news/5821017.html" target="_blank" rel="noopener">链接</a></li>
+<li>今日头条：东渡板块更新, 2025, 今日头条 <a class="cite" href="https://m.toutiao.com/a1852679485279244/" target="_blank" rel="noopener">链接</a></li>
+<li>凤凰财经：麦当劳地产模式, 2024, 凤凰网 <a class="cite" href="https://finance.ifeng.com/c/8lZNZNleRxz" target="_blank" rel="noopener">链接</a></li>
+<li>搜狐：容积率怎么“搬家”, 2025, 搜狐 <a class="cite" href="https://www.sohu.com/a/1024842756_121106908" target="_blank" rel="noopener">链接</a></li>
+<li>洛阳网：洛龙区老旧小区改造, 2023, 洛阳网 <a class="cite" href="https://news.lyd.com.cn/system/2023/08/03/032423110_02.shtml" target="_blank" rel="noopener">链接</a></li>
+<li>中国水网：厦门低效用地盘活, 2024, 中国水网 <a class="cite" href="https://www.hubpd.com/detail/index.html?contentId=2305843009218139088" target="_blank" rel="noopener">链接</a></li>
+<li>witbee：城市生命线数据孤岛痛点, 2024, 行业观察 <a class="cite" href="https://www.witbee.com.cn/NewsDetail.aspx?ID=2129" target="_blank" rel="noopener">链接</a></li>
+<li>pmmarket：城市更新如何算账（弱源·存疑）, 2026, 商业地产顾问 <a class="cite" href="http://www.pmmarket.cn/tsxz/zczx2/2026/0407/27830.html" target="_blank" rel="noopener">链接</a></li>
+<li>kandianzixun：小区路灯追太阳（弱源·存疑）, 2024, 自媒体 <a class="cite" href="https://kandianzixun.com/a/oxeelqnqk.html" target="_blank" rel="noopener">链接</a></li>
+<li>---</li></ul></section>
+<footer><span class="cr">创作者：River</span></footer>
+</div>
+</body>
+</html>
